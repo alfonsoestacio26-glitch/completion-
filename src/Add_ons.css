@@ -1,0 +1,119 @@
+.addons-page {
+  background: url("/image/bg-addons.jpg") center/cover no-repeat fixed;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #000;
+}
+
+.addons-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+}
+
+.addons-container {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 30px 50px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.addons-title {
+  font-size: 28px;
+  color: #0a3d62;
+  margin-bottom: 30px;
+}
+
+.addons-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.addon-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 220px;
+  padding-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.addon-card:hover {
+  transform: translateY(-6px);
+}
+
+.addon-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.addon-info {
+  padding: 10px;
+}
+
+.price {
+  color: #0a3d62;
+  font-weight: bold;
+}
+
+.quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.quantity-controls button {
+  background-color: #78c0e0;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.quantity-controls button:hover {
+  background-color: #0a3d62;
+}
+
+.addons-total {
+  font-size: 20px;
+  font-weight: bold;
+  background: white;
+  padding: 10px;
+  margin-top: 30px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.addons-nav {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.show-btn{
+   background-color: #f9ca24;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.show-btn:hover {
+    background-color: #0a74c5;
+  }

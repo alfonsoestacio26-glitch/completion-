@@ -1,0 +1,125 @@
+/* Fullscreen layout with all-white background */
+.meals-page {
+  background-color: #ffffff;
+  min-height: 100vh;
+  width: 100vw;
+  font-family: Arial, sans-serif;
+  color: #000; /* default black text */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Centered content wrapper */
+.meals-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 60px 20px;
+  color: #000;
+}
+
+/* Main container */
+.meals-container {
+  background: none;
+  padding: 50px 80px;
+  border-radius: 16px;
+  box-shadow: none;
+  text-align: center;
+  width: 95%;
+  max-width: 900px;
+  color: #000;
+}
+
+/* Title */
+.meals-title {
+  font-size: 32px;
+  color: #000; /* black text */
+  font-weight: 700;
+  margin-bottom: 30px;
+  border-bottom: 4px solid #000; /* black underline */
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Number of people input */
+.people-input {
+  font-size: 20px;
+  margin-bottom: 35px;
+  color: #000;
+}
+
+.people-input input {
+  margin-left: 10px;
+  width: 90px;
+  padding: 8px;
+  font-size: 18px;
+  border: 1px solid #000;
+  border-radius: 6px;
+  color: #000;
+  background: #fff;
+}
+
+/* Meals grid */
+.meals-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  justify-items: center;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+/* Each meal card */
+.meal-option {
+  background: #f2f2f2;
+  padding: 25px;
+  width: 85%;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  color: #000;
+}
+
+.meal-option:hover {
+  transform: scale(1.03);
+}
+
+.meal-option label {
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #000;
+}
+
+.meal-option p {
+  color: #000; /* black text for price */
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* Total cost display */
+.total-cost {
+  background: #dcdcdc; /* black background */
+  color: #000000; /* white text for contrast */
+  font-size: 24px;
+  font-weight: lighter;
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+/* Navigation buttons */
+.meals-nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 800px;
+  color: #000;
+}
